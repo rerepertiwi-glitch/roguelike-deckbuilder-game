@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mira Rows the Drowned Post — a roguelike deckbuilder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="rain" aria-hidden="true"></div>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">
+      <span class="lantern-dot" aria-hidden="true"></span>
+      <div>
+        <h1>Mira Rows the Drowned Post</h1>
+        <p>4:58 a.m. One lantern. Forty-one letters nobody alive sent.</p>
+      </div>
+    </div>
+    <div id="runstats" aria-label="Run status"></div>
+    <nav id="topnav">
+      <button id="btn-deck" type="button">Deck <kbd>D</kbd></button>
+      <button id="btn-map" type="button">Map <kbd>M</kbd></button>
+      <button id="btn-help" type="button">How to row <kbd>H</kbd></button>
+      <button id="btn-sound" type="button">Sound on</button>
+    </nav>
+  </header>
+  <main id="stage" aria-live="polite"></main>
+  <div id="overlay" hidden></div>
+  <div id="fxlayer" aria-hidden="true"></div>
+  <footer id="hintbar">Click a card, then click its target. Keys 1–9 play cards · E ends the turn · Esc closes panels.</footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
